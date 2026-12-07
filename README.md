@@ -2,13 +2,7 @@
 
 An interactive mobile UI component sandbox built with Flutter Web for real-time component styling, live WCAG contrast ratio auditing, and instant production code export for both **Flutter (Dart)** and **Jetpack Compose** without repetitive recompilation.
 
-![Status](https://shields.io)
-![Framework](https://shields.io)
-![Export](https://shields.io)
-
 🔗 **Live Demo:** https://saad-creator123.github.io/Native-Canvas/
-
----
 
 ## ✨ Features
 
